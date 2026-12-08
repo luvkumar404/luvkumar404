@@ -5,9 +5,9 @@ I'm a Software Engineer focused on backend engineering, distributed systems, and
 ## Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,js,ts,py,nodejs,express,react,nextjs,spring,fastapi&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=java,js,ts,py,nodejs,express,react,nextjs,spring,fastapi,postgres,mongodb,prisma,docker&theme=dark" />
   <br/>
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,prisma,docker,githubactions,git,linux,bash,aws,cloudflare,vercel&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=githubactions,git,linux,bash,aws,cloudflare,vercel&theme=dark" />
 </p>
 ## Connect
 
