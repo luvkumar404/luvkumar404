@@ -1,0 +1,32 @@
+name: README checks
+
+on:
+  push:
+    paths:
+      - README.md
+      - .github/workflows/readme.yml
+  pull_request:
+    paths:
+      - README.md
+      - .github/workflows/readme.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  lint:
+    name: Lint README
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '^24.15.0'
+
+      - name: Check Markdown
+        # Allow long badge URLs and the HTML used for theme-aware icons.
+        run: npx --yes --package=markdownlint-cli@0.50.1 -- markdownlint --disable MD013 MD033 -- README.md
