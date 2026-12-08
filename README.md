@@ -1,4 +1,4 @@
-# Love Kumar Chaudhary
+# 👋 Hi,
 
 I'm a software engineer focused on backend engineering and cloud infrastructure. I'm interested in how distributed systems scale and how infrastructure automation supports reliable deployments.
 
@@ -7,16 +7,6 @@ I'm a software engineer focused on backend engineering and cloud infrastructure.
 <p>
   <img src="assets/icon.svg" alt="">
 </p>
-
-**Languages** · Java, JavaScript, TypeScript, Python
-
-**Frameworks and runtimes** · Node.js, Express.js, React.js, Next.js, Spring, FastAPI
-
-**Databases and ORM** · PostgreSQL, MongoDB, Prisma
-
-**Cloud and developer tools** · Docker, GitHub Actions, Git, Linux, Bash, AWS, Cloudflare, Vercel
-
-<img src="assets/agentic-ai.svg" width="36" height="36" alt="" align="middle"> Agentic AI
 
 ## Connect
 
