@@ -4,33 +4,17 @@ I'm a software engineer focused on backend engineering and cloud infrastructure.
 
 ## Tech Stack
 
-**Languages** · Java, JavaScript, TypeScript, Python
+<p>
+  <img src="assets/icon.svg" alt="">
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,js,ts,py&amp;theme=dark">
-  <img src="https://skillicons.dev/icons?i=java,js,ts,py&amp;theme=light" height="36" alt="">
-</picture>
+**Languages** · Java, JavaScript, TypeScript, Python
 
 **Frameworks and runtimes** · Node.js, Express.js, React.js, Next.js, Spring, FastAPI
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,express,react,nextjs,spring,fastapi&amp;theme=dark">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,react,nextjs,spring,fastapi&amp;theme=light" height="36" alt="">
-</picture>
-
 **Databases and ORM** · PostgreSQL, MongoDB, Prisma
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,mongodb,prisma&amp;theme=dark">
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,prisma&amp;theme=light" height="36" alt="">
-</picture>
-
 **Cloud and developer tools** · Docker, GitHub Actions, Git, Linux, Bash, AWS, Cloudflare, Vercel
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,githubactions,git,linux,bash,aws,cloudflare,vercel&amp;theme=dark">
-  <img src="https://skillicons.dev/icons?i=docker,githubactions,git,linux,bash,aws,cloudflare,vercel&amp;theme=light" height="36" alt="">
-</picture>
 
 <img src="assets/agentic-ai.svg" width="36" height="36" alt="" align="middle"> Agentic AI
 
