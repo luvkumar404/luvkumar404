@@ -1,13 +1,14 @@
-# 👋 Hi,
+# 👋 Hi, I'm Love
 
-I'm a software engineer focused on backend engineering and cloud infrastructure. I'm interested in how distributed systems scale and how infrastructure automation supports reliable deployments.
+I'm a Software Engineer focused on backend engineering, distributed systems, and cloud infrastructure. I'm passionate about building scalable, reliable systems and exploring modern software architecture.
 
 ## Tech Stack
 
-<p>
-  <img src="assets/icon.svg" alt="">
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,js,ts,py,nodejs,express,react,nextjs,spring,fastapi&theme=dark" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,prisma,docker,githubactions,git,linux,bash,aws,cloudflare,vercel&theme=dark" />
 </p>
-
 ## Connect
 
 [![LinkedIn][linkedin-badge]](https://linkedin.com/in/love-kumar-chaudhary)
