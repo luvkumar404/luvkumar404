@@ -4,10 +4,35 @@ I'm a software engineer focused on backend engineering and cloud infrastructure.
 
 ## Tech Stack
 
+**Languages** · Java, JavaScript, TypeScript, Python
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,ts,js,py,nodejs,spring,postgres,mongodb,docker,aws,git,bash,githubactions&amp;theme=dark">
-  <img src="https://skillicons.dev/icons?i=java,ts,js,py,nodejs,spring,postgres,mongodb,docker,aws,git,bash,githubactions&amp;theme=light" width="480" alt="Java, TypeScript, JavaScript, Python, Node.js, Spring, PostgreSQL, MongoDB, Docker, AWS, Git, Bash scripting, and GitHub Actions">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,js,ts,py&amp;theme=dark">
+  <img src="https://skillicons.dev/icons?i=java,js,ts,py&amp;theme=light" height="36" alt="">
 </picture>
+
+**Frameworks and runtimes** · Node.js, Express.js, React.js, Next.js, Spring, FastAPI
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,express,react,nextjs,spring,fastapi&amp;theme=dark">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,react,nextjs,spring,fastapi&amp;theme=light" height="36" alt="">
+</picture>
+
+**Databases and ORM** · PostgreSQL, MongoDB, Prisma
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,mongodb,prisma&amp;theme=dark">
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,prisma&amp;theme=light" height="36" alt="">
+</picture>
+
+**Cloud and developer tools** · Docker, GitHub Actions, Git, Linux, Bash, AWS, Cloudflare, Vercel
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,githubactions,git,linux,bash,aws,cloudflare,vercel&amp;theme=dark">
+  <img src="https://skillicons.dev/icons?i=docker,githubactions,git,linux,bash,aws,cloudflare,vercel&amp;theme=light" height="36" alt="">
+</picture>
+
+<img src="assets/agentic-ai.svg" width="36" height="36" alt="" align="middle"> Agentic AI
 
 ## Connect
 
